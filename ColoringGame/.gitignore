@@ -1,0 +1,42 @@
+# ========== UNITY GENERATED ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# ========== UNITY AUTO FILES ==========
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ========== CRASH LOGS ==========
+hs_err_pid*
+*.log
+
+# ========== ANDROID BUILDS ==========
+*.apk
+*.aab
+
+# ========== BACKUP FOLDERS ==========
+*BackUpThisFolder*
+
+# ========== VS CODE ==========
+.vscode/
+
+# ========== OS FILES ==========
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d42a5edfb229e9447985a78ad12d6598, type: 3}
+  m_Name: Heart
+  m_EditorClassIdentifier: Assembly-CSharp::DrawingData
+  drawingName: Heart
+  drawingPrefab: {fileID: 3612318309383314605, guid: fc2a0ec7c2e9fb6428899c8c42b5d553, type: 3}
